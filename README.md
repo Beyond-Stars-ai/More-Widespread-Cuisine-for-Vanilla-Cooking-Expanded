@@ -4,6 +4,8 @@
 其他数值（营养、心情、工时、市场价、技能要求、原料需求）与对应原配方完全一致。
 
 **前置 mod：Vanilla Cooking Expanded（`VanillaExpanded.VCookE`）** —— 调味剂、`VCE_Condiments` 类、面粉 `VCE_Flour`、料理用电汤锅与相关贴图都由它提供；同时需要 Vanilla Expanded Framework（VEF）。
+GitHub 源码与更新记录：<https://github.com/Beyond-Stars-ai/More-Widespread-Cuisine-for-Vanilla-Cooking-Expanded>
+
 
 ## 需要
 - RimWorld 1.6 / 1.7
