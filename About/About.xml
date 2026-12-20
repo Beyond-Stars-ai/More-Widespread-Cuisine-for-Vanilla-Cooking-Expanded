@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>More Widespread Cuisine for Vanilla Cooking Expanded（料理更广泛的使用）</name>
+  <author>大肥鱼</author>
+  <packageId>local.cuisinemeals</packageId>
+  <description><![CDATA[[b]More Widespread Cuisine for Vanilla Cooking Expanded（料理更广泛的使用）[/b]
+[i]An unofficial, third-party add-on for Vanilla Cooking Expanded. / 非官方第三方附加补丁。[/i]
+
+Adds "(cuisine)" variants of all vanilla cooked meals, so that VCE condiments can be used on ordinary meals too - not only on Gourmet meals.
+Each cuisine meal uses the exact same ingredients as the original recipe, plus one VCE condiment per meal (4 for the x4 batch).
+Cooking skill requirement, nutrition, mood, work amount, market value and ingredient amounts all match the original recipe.
+Eating a cuisine meal triggers the condiment's 12-hour effect, because the condiment is recorded in the meal's ingredients.
+English and Simplified Chinese included.
+
+为原版烹饪拓展（VCE）与 Vanilla Expanded Framework（VEF）制作的非官方第三方附加补丁：为原版所有熟食增加「料理」版本，让调味剂也能用在普通餐食上（不再只限于 Gourmet）。
+每份料理的原料与原配方完全相同，额外消耗 1 个调味剂（×4 批量 4 个）；烹饪等级、营养、心情、工时、市场价和原料数量都与原配方一致。
+食用料理可触发调味剂的 12 小时效果；自带简体中文。
+
+Requires / 需要: Vanilla Cooking Expanded (2134308519), Vanilla Expanded Framework (2023507013).
+Not affiliated with the Vanilla Expanded team.]]></description>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>VanillaExpanded.VCookE</packageId>
+      <displayName>Vanilla Cooking Expanded</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2134308519</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>OskarPotocki.VanillaFactionsExpanded.Core</packageId>
+      <displayName>Vanilla Expanded Framework</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2023507013</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>OskarPotocki.VanillaFactionsExpanded.Core</li>
+    <li>VanillaExpanded.VCookE</li>
+  </loadAfter>
+</ModMetaData>

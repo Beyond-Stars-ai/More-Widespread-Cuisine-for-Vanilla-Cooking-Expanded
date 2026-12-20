@@ -1,0 +1,49 @@
+[b]More Widespread Cuisine for Vanilla Cooking Expanded[/b]
+[i]料理更广泛的使用 · unofficial VCE add-on[/i]
+
+An unofficial add-on patch for [b]Vanilla Cooking Expanded[/b] (VCE) and [b]Vanilla Expanded Framework[/b] (VEF).
+
+Condiments in VCE can normally only be used in Gourmet meals. This patch adds a "[b](cuisine)[/b]" variant of every vanilla cooked meal, so condiments can be used on ordinary meals too.
+
+[b]Features[/b]
+[list]
+[*]Clones 8 vanilla cooked meals and 16 recipes: simple / fine / lavish meals, their vegetarian & carnivore variants, and the packaged survival meal — each in single and x4 batch form.
+[*]A cuisine meal uses exactly the same ingredients as the original recipe, plus [b]one VCE condiment per meal[/b] (4 condiments for the x4 batch). Any condiment qualifies.
+[*]Cooking skill requirement, nutrition, mood, work amount, market value and ingredient amounts all match the original recipe.
+[*]Because the condiment is recorded in the meal's ingredients, eating a cuisine meal triggers that condiment's 12-hour thought/hediff effect (salt +3 mood, sugar +15% move speed, spices +5% manipulation, etc.).
+[*]English and Simplified Chinese localization included.
+[/list]
+
+[b]Requires[/b]
+[list]
+[*]Vanilla Cooking Expanded (2134308519)
+[*]Vanilla Expanded Framework
+[/list]
+
+[i]This is a fan-made patch and is not affiliated with the Vanilla Expanded team. Credits: Vanilla Expanded (Vanilla Cooking Expanded & Framework).[/i]
+
+[hr]
+
+[b]More Widespread Cuisine for Vanilla Cooking Expanded（料理更广泛的使用）[/b]
+[i]非官方第三方补丁[/i]
+
+为 [b]原版烹饪拓展（Vanilla Cooking Expanded，VCE）[/b] 与 [b]Vanilla Expanded Framework（VEF）[/b] 制作的非官方附加补丁。
+
+VCE 的调味剂常规只能用于 Gourmet 类料理。本补丁为原版所有熟食增加「[b]（料理）[/b]」版本，让调味剂也能用于普通餐食。
+
+[b]内容[/b]
+[list]
+[*]复制原版 8 种熟食、16 条烹饪配方：简单/精致/奢侈食物、其素食与肉食变体，以及包装生存食品——各含单份与 ×4 批量。
+[*]每份料理的原料与原配方相同，额外消耗 [b]1 个调味剂/份[/b]（×4 批量为 4 个）；任意调味剂均可。
+[*]烹饪技能要求、营养、心情、工时、市场价与原料数量都与原配方一致。
+[*]调味剂会记入餐食原料（CompIngredients），吃下后触发对应调味剂的 12 小时效果（如盐 +3 心情、糖 +15% 移速、香料 +5% 操作等）。
+[*]自带英文与简体中文。
+[/list]
+
+[b]需要[/b]
+[list]
+[*]Vanilla Cooking Expanded（2134308519）
+[*]Vanilla Expanded Framework
+[/list]
+
+[i]本补丁为爱好者制作，与 Vanilla Expanded 团队无关。致谢：Vanilla Expanded（Vanilla Cooking Expanded 与 Framework）。[/i]

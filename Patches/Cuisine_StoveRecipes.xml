@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="ElectricStove"]/recipes</xpath>
+    <value>
+      <li>Cuisine_CookMealSimple</li>
+      <li>Cuisine_CookMealSimpleBulk</li>
+      <li>Cuisine_CookMealFine</li>
+      <li>Cuisine_CookMealFineBulk</li>
+      <li>Cuisine_CookMealFine_Veg</li>
+      <li>Cuisine_CookMealFineBulk_Veg</li>
+      <li>Cuisine_CookMealFine_Meat</li>
+      <li>Cuisine_CookMealFineBulk_Meat</li>
+      <li>Cuisine_CookMealLavish</li>
+      <li>Cuisine_CookMealLavishBulk</li>
+      <li>Cuisine_CookMealLavish_Veg</li>
+      <li>Cuisine_CookMealLavishBulk_Veg</li>
+      <li>Cuisine_CookMealLavish_Meat</li>
+      <li>Cuisine_CookMealLavishBulk_Meat</li>
+      <li>Cuisine_CookMealSurvival</li>
+      <li>Cuisine_CookMealSurvivalBulk</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="FueledStove"]/recipes</xpath>
+    <value>
+      <li>Cuisine_CookMealSimple</li>
+      <li>Cuisine_CookMealSimpleBulk</li>
+      <li>Cuisine_CookMealFine</li>
+      <li>Cuisine_CookMealFineBulk</li>
+      <li>Cuisine_CookMealFine_Veg</li>
+      <li>Cuisine_CookMealFineBulk_Veg</li>
+      <li>Cuisine_CookMealFine_Meat</li>
+      <li>Cuisine_CookMealFineBulk_Meat</li>
+      <li>Cuisine_CookMealLavish</li>
+      <li>Cuisine_CookMealLavishBulk</li>
+      <li>Cuisine_CookMealLavish_Veg</li>
+      <li>Cuisine_CookMealLavishBulk_Veg</li>
+      <li>Cuisine_CookMealLavish_Meat</li>
+      <li>Cuisine_CookMealLavishBulk_Meat</li>
+      <li>Cuisine_CookMealSurvival</li>
+      <li>Cuisine_CookMealSurvivalBulk</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Campfire"]/recipes</xpath>
+    <value>
+      <li>Cuisine_CookMealSimple</li>
+      <li>Cuisine_CookMealSimpleBulk</li>
+    </value>
+  </Operation>
+</Patch>
