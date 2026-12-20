@@ -42,10 +42,4 @@
   <Cuisine_CookMealLavishBulk_Meat.label>烹饪肉食奢侈食物（料理）×4</Cuisine_CookMealLavishBulk_Meat.label>
   <Cuisine_CookMealLavishBulk_Meat.description>用肉类食材烹饪 4 份非常复杂的餐食。为了获得最佳饮食体验，大量食材会被浪费。仅靠肉类食材做出多样风味会带来额外的低效。料理版：每份额外加入 1 个调味剂。</Cuisine_CookMealLavishBulk_Meat.description>
   <Cuisine_CookMealLavishBulk_Meat.jobString>烹饪 4 份肉食奢侈食物（料理）。</Cuisine_CookMealLavishBulk_Meat.jobString>
-  <Cuisine_CookMealSurvival.label>烹饪包装生存食品（料理）</Cuisine_CookMealSurvival.label>
-  <Cuisine_CookMealSurvival.description>用肉类和植物食材的组合制作一份包装生存餐食。在保存过程中，大量食材会被浪费。料理版：每份额外加入 1 个调味剂。</Cuisine_CookMealSurvival.description>
-  <Cuisine_CookMealSurvival.jobString>烹饪包装生存食品（料理）。</Cuisine_CookMealSurvival.jobString>
-  <Cuisine_CookMealSurvivalBulk.label>烹饪包装生存食品（料理）×4</Cuisine_CookMealSurvivalBulk.label>
-  <Cuisine_CookMealSurvivalBulk.description>用肉类和植物食材的组合制作 4 份包装生存餐食。在保存过程中，大量食材会被浪费。料理版：每份额外加入 1 个调味剂。</Cuisine_CookMealSurvivalBulk.description>
-  <Cuisine_CookMealSurvivalBulk.jobString>烹饪 4 份包装生存食品（料理）。</Cuisine_CookMealSurvivalBulk.jobString>
 </LanguageData>

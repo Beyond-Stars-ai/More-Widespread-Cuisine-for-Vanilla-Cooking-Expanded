@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Cuisine_SimpleBake.label>简单面点（料理）</Cuisine_SimpleBake.label>
+  <Cuisine_SimpleBake.description>用少许面粉和其它材料快速烹饪出的一份简单面点。</Cuisine_SimpleBake.description>
+  <Cuisine_FineBake.label>精致面点（料理）</Cuisine_FineBake.label>
+  <Cuisine_FineBake.description>选择多种原料，精心烹饪出的一份相对复杂的面点。</Cuisine_FineBake.description>
+  <Cuisine_LavishBake.label>奢侈面点（料理）</Cuisine_LavishBake.label>
+  <Cuisine_LavishBake.description>厨艺界的大师级作品，这份面点同时滋养了身体、思想和灵魂。</Cuisine_LavishBake.description>
+  <Cuisine_SimpleGrill.label>简单烤肉（料理）</Cuisine_SimpleGrill.label>
+  <Cuisine_SimpleGrill.description>用少许肉材快速烹饪出的一份简单烤肉。能量非常足，烧烤过的肉会让人很长时间感受不到饥饿。冷冻时会失去这种效用。</Cuisine_SimpleGrill.description>
+  <Cuisine_FineGrill.label>精致烤肉（料理）</Cuisine_FineGrill.label>
+  <Cuisine_FineGrill.description>选择多种原料，精心烹饪出的一份相对复杂的烤肉。能量非常足，烧烤过的肉会让人很长时间感受不到饥饿。冷冻时会失去这种效用。</Cuisine_FineGrill.description>
+  <Cuisine_LavishGrill.label>奢侈烤肉（料理）</Cuisine_LavishGrill.label>
+  <Cuisine_LavishGrill.description>厨艺界的大师级作品，这份烤肉同时滋养了身体、思想和灵魂。能量非常足，烧烤过的肉会让人很长时间感受不到饥饿。冷冻时会失去这种效用。</Cuisine_LavishGrill.description>
+  <Cuisine_RuinedSimpleGrill.label>凉透的简单烤肉（料理）</Cuisine_RuinedSimpleGrill.label>
+  <Cuisine_RuinedSimpleGrill.description>用少许肉材烹饪的简单烤肉。这份烤肉已经被冷冻过，虽然依旧能吃但不再能提供饱腹感。</Cuisine_RuinedSimpleGrill.description>
+  <Cuisine_RuinedFineGrill.label>凉透的精致烤肉（料理）</Cuisine_RuinedFineGrill.label>
+  <Cuisine_RuinedFineGrill.description>选择多种原料，精心烹饪出的一份相对复杂的烤肉。这份烤肉已经被冷冻过，虽然依旧能吃但不再能提供饱腹感。</Cuisine_RuinedFineGrill.description>
+  <Cuisine_RuinedLavishGrill.label>凉透的奢侈烤肉（料理）</Cuisine_RuinedLavishGrill.label>
+  <Cuisine_RuinedLavishGrill.description>厨艺界的大师级作品，这份烤肉同时滋养了身体、思想和灵魂。这份烤肉已经被冷冻过，虽然依旧能吃但不再能提供饱腹感。</Cuisine_RuinedLavishGrill.description>
+  <Cuisine_UncookedSoupSimple.label>简单汤料（料理）</Cuisine_UncookedSoupSimple.label>
+  <Cuisine_UncookedSoupSimple.description>未被煮过的简单汤料，需要在电汤锅被炖熟后才能食用。</Cuisine_UncookedSoupSimple.description>
+  <Cuisine_UncookedSoupFine.label>精致汤料（料理）</Cuisine_UncookedSoupFine.label>
+  <Cuisine_UncookedSoupFine.description>未被煮过的精致汤料，需要在电汤锅被炖熟后才能食用。</Cuisine_UncookedSoupFine.description>
+  <Cuisine_UncookedSoupLavish.label>奢侈汤料（料理）</Cuisine_UncookedSoupLavish.label>
+  <Cuisine_UncookedSoupLavish.description>未被煮过的奢侈汤料，需要在电汤锅被炖熟后才能食用。</Cuisine_UncookedSoupLavish.description>
+  <Cuisine_CookedSoupSimple.label>简单汤食（料理）</Cuisine_CookedSoupSimple.label>
+  <Cuisine_CookedSoupSimple.description>用少许材料慢慢烹饪出的一份简单汤食。</Cuisine_CookedSoupSimple.description>
+  <Cuisine_CookedSoupFine.label>精致汤食（料理）</Cuisine_CookedSoupFine.label>
+  <Cuisine_CookedSoupFine.description>选择多种原料，精心烹饪出的一份相对复杂的汤食。</Cuisine_CookedSoupFine.description>
+  <Cuisine_CookedSoupLavish.label>奢侈汤食（料理）</Cuisine_CookedSoupLavish.label>
+  <Cuisine_CookedSoupLavish.description>厨艺界的大师级作品，这份汤食同时滋养了身体、思想和灵魂。</Cuisine_CookedSoupLavish.description>
+</LanguageData>

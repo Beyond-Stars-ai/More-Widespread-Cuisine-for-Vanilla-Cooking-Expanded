@@ -1,23 +1,30 @@
 [b]More Widespread Cuisine for Vanilla Cooking Expanded[/b]
 [i]料理更广泛的使用 · unofficial VCE add-on[/i]
 
-An unofficial add-on patch for [b]Vanilla Cooking Expanded[/b] (VCE) and [b]Vanilla Expanded Framework[/b] (VEF).
+An unofficial add-on patch for [b]Vanilla Cooking Expanded (VCE)[/b], requiring [b]Vanilla Expanded Framework (VEF)[/b].
+[b]Prerequisite mod: Vanilla Cooking Expanded (2134308519).[/b] This patch does not include VCE itself; VCE must be installed and loaded first.
 
-Condiments in VCE can normally only be used in Gourmet meals. This patch adds a "[b](cuisine)[/b]" variant of every vanilla cooked meal, so condiments can be used on ordinary meals too.
+VCE's gourmet dishes already use condiments. This patch adds a "[b](cuisine)[/b]" version of ordinary dishes: the original recipe plus one VCE condiment per serving, so condiments can be used more widely.
 
-[b]Features[/b]
+[b]Features (v1.1.0)[/b]
 [list]
-[*]Clones 8 vanilla cooked meals and 16 recipes: simple / fine / lavish meals, their vegetarian & carnivore variants, and the packaged survival meal — each in single and x4 batch form.
-[*]A cuisine meal uses exactly the same ingredients as the original recipe, plus [b]one VCE condiment per meal[/b] (4 condiments for the x4 batch). Any condiment qualifies.
-[*]Cooking skill requirement, nutrition, mood, work amount, market value and ingredient amounts all match the original recipe.
-[*]Because the condiment is recorded in the meal's ingredients, eating a cuisine meal triggers that condiment's 12-hour thought/hediff effect (salt +3 mood, sugar +15% move speed, spices +5% manipulation, etc.).
+[*][b]Vanilla cooked meals — 7 dishes, 14 recipes:[/b] simple meal; fine meal, vegetarian fine meal, carnivore fine meal; lavish meal, vegetarian lavish meal, carnivore lavish meal. Each has a single and an x4 batch recipe. All take one condiment per serving.
+[*][b]Packaged survival meals have no cuisine version[/b] (the cuisined survival meal and its recipes were removed in 1.1.0) — easier stacking and better balance.
+[*][b]Vanilla Cooking Expanded (base mod) foods — 9 dishes, 15 recipes + 3 electric-pot soup processes:[/b]
+[*]— simple / fine / lavish bake: x2 and x8 recipes, 2 / 8 condiments; electric or fueled stove.
+[*]— simple / fine / lavish grill: single and x4 recipes, 1 / 4 condiments; VCE grill. Each cuisine grill freezes into its own cuisine "ruined" form.
+[*]— simple / fine / lavish soup: make a cuisine uncooked soup (10 condiments per pot), then simmer it in VCE's electric pot for 10 cuisine soups.
+[*]Each cuisine dish copies the source recipe's ingredients, nutrition, mood, work amount, market value, skill requirement and research prerequisite; the only extra is [b]one VCE condiment per serving[/b]. Any VCE condiment qualifies.
+[*]The condiment is recorded in the meal's ingredients, so eating a cuisine meal triggers that condiment's 12-hour thought/hediff effect (salt +3 mood, sugar +15% move speed, spices +5% manipulation, etc.).
+[*]VCE's Gourmet tiers (Gourmet meal, bake, grill, soup, dessert) already require condiments and are left unchanged.
+[*]Scope: [b]base Vanilla Cooking Expanded only[/b]. Desserts are not cuisined (VCE's desserts are FoodMeals / social-drug items, not ordinary meals). VCE sub-addons (Bakery, Fishing, Plants Expanded, etc.), other mods' foods, deep-fried snacks, cheese, canned food and raw ingredients are not cuisined in this batch.
 [*]English and Simplified Chinese localization included.
 [/list]
 
 [b]Requires[/b]
 [list]
-[*]Vanilla Cooking Expanded (2134308519)
-[*]Vanilla Expanded Framework
+[*][b]Vanilla Cooking Expanded[/b] (2134308519) — prerequisite mod
+[*]Vanilla Expanded Framework (2023507013)
 [/list]
 
 [i]This is a fan-made patch and is not affiliated with the Vanilla Expanded team. Credits: Vanilla Expanded (Vanilla Cooking Expanded & Framework).[/i]
@@ -27,23 +34,30 @@ Condiments in VCE can normally only be used in Gourmet meals. This patch adds a 
 [b]More Widespread Cuisine for Vanilla Cooking Expanded（料理更广泛的使用）[/b]
 [i]非官方第三方补丁[/i]
 
-为 [b]原版烹饪拓展（Vanilla Cooking Expanded，VCE）[/b] 与 [b]Vanilla Expanded Framework（VEF）[/b] 制作的非官方附加补丁。
+为 [b]原版烹饪拓展（Vanilla Cooking Expanded，VCE）[/b] 制作的非官方附加补丁，需要 [b]Vanilla Expanded Framework（VEF）[/b]。
+[b]前置 mod：Vanilla Cooking Expanded（工坊 2134308519）。[/b] 本补丁不包含 VCE 本体，必须先安装并启用 VCE。
 
-VCE 的调味剂常规只能用于 Gourmet 类料理。本补丁为原版所有熟食增加「[b]（料理）[/b]」版本，让调味剂也能用于普通餐食。
+VCE 的豪华（Gourmet）类料理本来就会使用调味剂。本补丁为普通餐食增加「[b]（料理）[/b]」版本：沿用原配方，每份额外加入 1 个 VCE 调味剂，让调味剂能更广泛地使用。
 
-[b]内容[/b]
+[b]内容（v1.1.0）[/b]
 [list]
-[*]复制原版 8 种熟食、16 条烹饪配方：简单/精致/奢侈食物、其素食与肉食变体，以及包装生存食品——各含单份与 ×4 批量。
-[*]每份料理的原料与原配方相同，额外消耗 [b]1 个调味剂/份[/b]（×4 批量为 4 个）；任意调味剂均可。
-[*]烹饪技能要求、营养、心情、工时、市场价与原料数量都与原配方一致。
-[*]调味剂会记入餐食原料（CompIngredients），吃下后触发对应调味剂的 12 小时效果（如盐 +3 心情、糖 +15% 移速、香料 +5% 操作等）。
+[*][b]原版餐食——7 种，14 条配方：[/b]简单食物；精致食物、素食精致食物、肉食精致食物；奢侈食物、素食奢侈食物、肉食奢侈食物。各含单份与 ×4 批量，每份额外 1 个调味剂。
+[*][b]包装生存食品不做料理版[/b]（1.1.0 已移除料理版及其配方）——方便堆叠，也为了平衡。
+[*][b]Vanilla Cooking Expanded（原版本体）新增餐食——9 种，15 条配方 + 3 条电汤锅加工：[/b]
+[*]— 简单 / 精致 / 奢侈面点：×2、×8 配方，分别加 2 / 8 个调味剂；电炉灶或燃料炉灶。
+[*]— 简单 / 精致 / 奢侈烤肉：单份、×4 配方，分别加 1 / 4 个调味剂；VCE 烤架。料理烤肉冷冻后会变成对应的「凉透的…（料理）」形态。
+[*]— 简单 / 精致 / 奢侈汤食：先用炉灶做料理汤料（一锅加 10 个调味剂），再放入 VCE 电汤锅炖成 10 份料理汤食。
+[*]料理版的营养、心情、工时、市场价、技能要求、研究前置和原配方一致，只额外增加[b]每份 1 个 VCE 调味剂[/b]；任意 VCE 调味剂均可。
+[*]调味剂记入餐食原料（CompIngredients），吃下后触发对应调味剂的 12 小时思想/状态效果（如盐 +3 心情、糖 +15% 移速、香料 +5% 操作等）。
+[*]VCE 的豪华（Gourmet）档（Gourmet meal / bake / grill / soup / dessert）本来就需要调味剂，保持不变。
+[*]范围：[b]只做原版 VCE 本体[/b]。甜点不做料理版（VCE 甜点属于 FoodMeals / 社交药物类，不是普通正餐）。本批不包含 VCE 子扩展（Bakery、Fishing、Plants Expanded 等）、其他 mod 的食物，也不包含油炸小吃、奶酪、罐头和原料。
 [*]自带英文与简体中文。
 [/list]
 
 [b]需要[/b]
 [list]
-[*]Vanilla Cooking Expanded（2134308519）
-[*]Vanilla Expanded Framework
+[*][b]Vanilla Cooking Expanded[/b]（2134308519）——前置 mod
+[*]Vanilla Expanded Framework（2023507013）
 [/list]
 
 [i]本补丁为爱好者制作，与 Vanilla Expanded 团队无关。致谢：Vanilla Expanded（Vanilla Cooking Expanded 与 Framework）。[/i]

@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <Cuisine_CookBakeSimple.label>烹饪简单面点（料理）×2</Cuisine_CookBakeSimple.label>
+  <Cuisine_CookBakeSimple.description>用少许面粉和其它材料烹饪两份简单的面点。料理版：每份额外加入 1 个调味剂。</Cuisine_CookBakeSimple.description>
+  <Cuisine_CookBakeSimple.jobString>正在烹饪两份简单面点（料理）。</Cuisine_CookBakeSimple.jobString>
+  <Cuisine_CookBakeSimpleBulk.label>烹饪简单面点（料理）×8</Cuisine_CookBakeSimpleBulk.label>
+  <Cuisine_CookBakeSimpleBulk.description>用少许面粉和其它材料烹饪八份简单的面点。料理版：每份额外加入 1 个调味剂。</Cuisine_CookBakeSimpleBulk.description>
+  <Cuisine_CookBakeSimpleBulk.jobString>正在烹饪八份简单面点（料理）。</Cuisine_CookBakeSimpleBulk.jobString>
+  <Cuisine_CookBakeFine.label>烹饪精致面点（料理）×2</Cuisine_CookBakeFine.label>
+  <Cuisine_CookBakeFine.description>将多种材料组合，烹饪两份相对复杂的面点。料理版：每份额外加入 1 个调味剂。</Cuisine_CookBakeFine.description>
+  <Cuisine_CookBakeFine.jobString>正在烹饪两份精致面点（料理）。</Cuisine_CookBakeFine.jobString>
+  <Cuisine_CookBakeFineBulk.label>烹饪精致面点（料理）×8</Cuisine_CookBakeFineBulk.label>
+  <Cuisine_CookBakeFineBulk.description>将多种材料组合，烹饪八份相对复杂的面点。料理版：每份额外加入 1 个调味剂。</Cuisine_CookBakeFineBulk.description>
+  <Cuisine_CookBakeFineBulk.jobString>正在烹饪八份精致面点（料理）。</Cuisine_CookBakeFineBulk.jobString>
+  <Cuisine_CookBakeLavish.label>烹饪奢侈面点（料理）×2</Cuisine_CookBakeLavish.label>
+  <Cuisine_CookBakeLavish.description>烹饪两份艺术般的面点，可以荡涤身心。料理版：每份额外加入 1 个调味剂。</Cuisine_CookBakeLavish.description>
+  <Cuisine_CookBakeLavish.jobString>正在烹饪两份奢侈面点（料理）。</Cuisine_CookBakeLavish.jobString>
+  <Cuisine_CookBakeLavishBulk.label>烹饪奢侈面点（料理）×8</Cuisine_CookBakeLavishBulk.label>
+  <Cuisine_CookBakeLavishBulk.description>烹饪八份艺术般的面点，可以荡涤身心。料理版：每份额外加入 1 个调味剂。</Cuisine_CookBakeLavishBulk.description>
+  <Cuisine_CookBakeLavishBulk.jobString>正在烹饪八份奢侈面点（料理）。</Cuisine_CookBakeLavishBulk.jobString>
+  <Cuisine_CookGrillSimple.label>烹饪简单烤肉（料理）</Cuisine_CookGrillSimple.label>
+  <Cuisine_CookGrillSimple.description>用少许肉材烹饪一份简单的烤肉。料理版：每份额外加入 1 个调味剂。</Cuisine_CookGrillSimple.description>
+  <Cuisine_CookGrillSimple.jobString>正在烹饪简单烤肉（料理）。</Cuisine_CookGrillSimple.jobString>
+  <Cuisine_CookGrillSimpleBulk.label>烹饪简单烤肉（料理）×4</Cuisine_CookGrillSimpleBulk.label>
+  <Cuisine_CookGrillSimpleBulk.description>用少许肉材烹饪四份简单的烤肉。料理版：每份额外加入 1 个调味剂。</Cuisine_CookGrillSimpleBulk.description>
+  <Cuisine_CookGrillSimpleBulk.jobString>正在烹饪四份简单烤肉（料理）。</Cuisine_CookGrillSimpleBulk.jobString>
+  <Cuisine_CookGrillFine.label>烹饪精致烤肉（料理）</Cuisine_CookGrillFine.label>
+  <Cuisine_CookGrillFine.description>将多种材料组合，烹饪一份相对复杂的烤肉。料理版：每份额外加入 1 个调味剂。</Cuisine_CookGrillFine.description>
+  <Cuisine_CookGrillFine.jobString>正在烹饪精致烤肉（料理）。</Cuisine_CookGrillFine.jobString>
+  <Cuisine_CookGrillFineBulk.label>烹饪精致烤肉（料理）×4</Cuisine_CookGrillFineBulk.label>
+  <Cuisine_CookGrillFineBulk.description>将多种材料组合，烹饪四份相对复杂的烤肉。料理版：每份额外加入 1 个调味剂。</Cuisine_CookGrillFineBulk.description>
+  <Cuisine_CookGrillFineBulk.jobString>正在烹饪四份精致烤肉（料理）。</Cuisine_CookGrillFineBulk.jobString>
+  <Cuisine_CookGrillLavish.label>烹饪奢侈烤肉（料理）</Cuisine_CookGrillLavish.label>
+  <Cuisine_CookGrillLavish.description>烹饪一份艺术般的烤肉，可以荡涤身心。料理版：每份额外加入 1 个调味剂。</Cuisine_CookGrillLavish.description>
+  <Cuisine_CookGrillLavish.jobString>正在烹饪奢侈烤肉（料理）。</Cuisine_CookGrillLavish.jobString>
+  <Cuisine_CookGrillLavishBulk.label>烹饪奢侈烤肉（料理）×4</Cuisine_CookGrillLavishBulk.label>
+  <Cuisine_CookGrillLavishBulk.description>烹饪四份艺术般的烤肉，可以荡涤身心。料理版：每份额外加入 1 个调味剂。</Cuisine_CookGrillLavishBulk.description>
+  <Cuisine_CookGrillLavishBulk.jobString>正在烹饪四份奢侈烤肉（料理）。</Cuisine_CookGrillLavishBulk.jobString>
+  <Cuisine_CookSoupSimple.label>制作简单汤料（料理）</Cuisine_CookSoupSimple.label>
+  <Cuisine_CookSoupSimple.description>用少许材料制作一份简单的汤料。料理版：每份汤食额外加入 1 个调味剂（一锅 10 份，共 10 个）。</Cuisine_CookSoupSimple.description>
+  <Cuisine_CookSoupSimple.jobString>正在制作简单汤料（料理）。</Cuisine_CookSoupSimple.jobString>
+  <Cuisine_CookSoupFine.label>制作精致汤料（料理）</Cuisine_CookSoupFine.label>
+  <Cuisine_CookSoupFine.description>将多种材料组合，制作一份相对复杂的汤料。料理版：每份汤食额外加入 1 个调味剂（一锅 10 份，共 10 个）。</Cuisine_CookSoupFine.description>
+  <Cuisine_CookSoupFine.jobString>正在制作精致汤料（料理）。</Cuisine_CookSoupFine.jobString>
+  <Cuisine_CookSoupLavish.label>制作奢侈汤料（料理）</Cuisine_CookSoupLavish.label>
+  <Cuisine_CookSoupLavish.description>制作一份艺术般的汤料，可以荡涤身心。料理版：每份汤食额外加入 1 个调味剂（一锅 10 份，共 10 个）。</Cuisine_CookSoupLavish.description>
+  <Cuisine_CookSoupLavish.jobString>正在制作奢侈汤料（料理）。</Cuisine_CookSoupLavish.jobString>
+</LanguageData>

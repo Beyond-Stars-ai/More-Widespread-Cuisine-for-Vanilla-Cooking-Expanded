@@ -17,8 +17,6 @@
       <li>Cuisine_CookMealLavishBulk_Veg</li>
       <li>Cuisine_CookMealLavish_Meat</li>
       <li>Cuisine_CookMealLavishBulk_Meat</li>
-      <li>Cuisine_CookMealSurvival</li>
-      <li>Cuisine_CookMealSurvivalBulk</li>
     </value>
   </Operation>
   <Operation Class="PatchOperationAdd">
@@ -38,8 +36,6 @@
       <li>Cuisine_CookMealLavishBulk_Veg</li>
       <li>Cuisine_CookMealLavish_Meat</li>
       <li>Cuisine_CookMealLavishBulk_Meat</li>
-      <li>Cuisine_CookMealSurvival</li>
-      <li>Cuisine_CookMealSurvivalBulk</li>
     </value>
   </Operation>
   <Operation Class="PatchOperationAdd">

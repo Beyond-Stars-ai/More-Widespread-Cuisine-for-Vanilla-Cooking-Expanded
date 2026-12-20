@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <PipeSystem.ProcessDef>
+    <defName>Cuisine_SimpleSoupRecipe</defName>
+    <label>Cook Simple Soup (cuisine)</label>
+    <description>Turns an uncooked simple soup (cuisine) into 10 cooked simple soups (cuisine).</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <autoExtract>false</autoExtract>
+    <useIngredients>true</useIngredients>
+    <transfersIngredientList>true</transfersIngredientList>
+    <priorityInBillList>0</priorityInBillList>
+    <ingredients>
+      <li>
+        <thing>Cuisine_UncookedSoupSimple</thing>
+        <countNeeded>1</countNeeded>
+      </li>
+    </ingredients>
+    <ticks>120000</ticks>
+    <results>
+      <li>
+        <thing>Cuisine_CookedSoupSimple</thing>
+        <count>10</count>
+      </li>
+    </results>
+    <noPowerDestroysProgress>true</noPowerDestroysProgress>
+    <noPowerDestroysMessage>VCE_SoupFailurePower</noPowerDestroysMessage>
+    <noPowerDestroysInitialWarning>VCE_SoupFailurePowerWarning</noPowerDestroysInitialWarning>
+    <rareTicksToDestroy>10</rareTicksToDestroy>
+    <destroyIngredientsOnStart>true</destroyIngredientsOnStart>
+  </PipeSystem.ProcessDef>
+  <PipeSystem.ProcessDef>
+    <defName>Cuisine_FineSoupRecipe</defName>
+    <label>Cook Fine Soup (cuisine)</label>
+    <description>Turns an uncooked fine soup (cuisine) into 10 cooked fine soups (cuisine).</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <autoExtract>false</autoExtract>
+    <useIngredients>true</useIngredients>
+    <transfersIngredientList>true</transfersIngredientList>
+    <priorityInBillList>1</priorityInBillList>
+    <ingredients>
+      <li>
+        <thing>Cuisine_UncookedSoupFine</thing>
+        <countNeeded>1</countNeeded>
+      </li>
+    </ingredients>
+    <ticks>120000</ticks>
+    <results>
+      <li>
+        <thing>Cuisine_CookedSoupFine</thing>
+        <count>10</count>
+      </li>
+    </results>
+    <noPowerDestroysProgress>true</noPowerDestroysProgress>
+    <noPowerDestroysMessage>VCE_SoupFailurePower</noPowerDestroysMessage>
+    <noPowerDestroysInitialWarning>VCE_SoupFailurePowerWarning</noPowerDestroysInitialWarning>
+    <rareTicksToDestroy>10</rareTicksToDestroy>
+    <destroyIngredientsOnStart>true</destroyIngredientsOnStart>
+  </PipeSystem.ProcessDef>
+  <PipeSystem.ProcessDef>
+    <defName>Cuisine_LavishSoupRecipe</defName>
+    <label>Cook Lavish Soup (cuisine)</label>
+    <description>Turns an uncooked lavish soup (cuisine) into 10 cooked lavish soups (cuisine).</description>
+    <spawnOnInteractionCell>true</spawnOnInteractionCell>
+    <autoExtract>false</autoExtract>
+    <useIngredients>true</useIngredients>
+    <transfersIngredientList>true</transfersIngredientList>
+    <priorityInBillList>2</priorityInBillList>
+    <ingredients>
+      <li>
+        <thing>Cuisine_UncookedSoupLavish</thing>
+        <countNeeded>1</countNeeded>
+      </li>
+    </ingredients>
+    <ticks>120000</ticks>
+    <results>
+      <li>
+        <thing>Cuisine_CookedSoupLavish</thing>
+        <count>10</count>
+      </li>
+    </results>
+    <noPowerDestroysProgress>true</noPowerDestroysProgress>
+    <noPowerDestroysMessage>VCE_SoupFailurePower</noPowerDestroysMessage>
+    <noPowerDestroysInitialWarning>VCE_SoupFailurePowerWarning</noPowerDestroysInitialWarning>
+    <rareTicksToDestroy>10</rareTicksToDestroy>
+    <destroyIngredientsOnStart>true</destroyIngredientsOnStart>
+  </PipeSystem.ProcessDef>
+</Defs>
